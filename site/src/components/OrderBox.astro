@@ -1,0 +1,48 @@
+---
+/** Product-page order box in the hero. One price for every product: $0.50 per
+ *  sleeve (or tray) in runs of 500, the MOQ the site already states — the
+ *  same figures the Product JSON-LD Offer reads from src/data/pricing.ts.
+ *  "Add to order" keeps the line in localStorage (public/scripts/order.js) and
+ *  opens /checkout/; without JavaScript the form still lands on
+ *  /checkout/?add=<slug>&qty=<n>. No pack total is shown here; the real bill
+ *  is on /checkout/. Shipping is confirmed on the invoice because the site
+ *  states no rate. */
+import { UNIT_PRICE, UNIT_PRICE_TEXT, PACK_QTY, MAX_QTY, QUANTITIES, CART_KEY, CLAIM_DAYS, HANDLING_DAYS } from '../lib/order';
+import { SITE } from '../data/site';
+import Icon from './Icon.astro';
+import PayBadge from './PayBadge.astro';
+import TrustSeals from './TrustSeals.astro';
+interface Props { product: string; slug: string; unit: string; }
+const { product, slug, unit } = Astro.props;
+const formId = `order-${slug}`;
+---
+<div class="orderbox" id="order">
+  <p class="orderbox__from" id={`${formId}-heading`}><strong>Starting from {UNIT_PRICE_TEXT} per {unit}</strong></p>
+  <p class="orderbox__copy">Printed with your artwork, in runs of {PACK_QTY}. Size, board and finish are confirmed on your free digital proof; the shipping cost for your address comes with it.</p>
+  <form method="get" action="/checkout/" data-order-box data-slug={slug} data-unit={UNIT_PRICE} data-cart-key={CART_KEY}
+    aria-labelledby={`${formId}-heading`}>
+    <input type="hidden" name="add" value={slug} />
+    <div class="orderbox__row">
+      <div class="field orderbox__qty">
+        <label for={`${formId}-quantity`}>Quantity</label>
+        <select id={`${formId}-quantity`} name="qty" required data-order-qty>
+          {QUANTITIES.map((qty) => (
+            <option value={qty} selected={qty === 1000}>{qty.toLocaleString('en-US')} {unit}s</option>
+          ))}
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary btn-lg orderbox__add" data-order-add>
+        Add to order
+        <Icon name="arrow" size={17} />
+      </button>
+    </div>
+    <p class="orderbox__hint">Review your order and add the delivery address on the next page. No payment is taken online: pay by PayPal invoice or bank transfer after the proof, or cash on delivery in the US and Canada. Production {HANDLING_DAYS[0]}–{HANDLING_DAYS[1]} business days after approval.</p>
+    <PayBadge />
+    <TrustSeals />
+    <p class="orderbox__note">
+      Our <a href="/terms-conditions/">terms</a> cover production, delivery and returns: damaged or misprinted goods are reprinted or refunded when reported within {CLAIM_DAYS} days of delivery.
+      More than {MAX_QTY.toLocaleString('en-US')} pieces, or a custom size? <a href="#quote">Get a free quote</a> or call <a href={`tel:${SITE.phone}`}>{SITE.phone}</a>.
+    </p>
+  </form>
+</div>
+<script src="/scripts/order.js" defer is:inline></script>

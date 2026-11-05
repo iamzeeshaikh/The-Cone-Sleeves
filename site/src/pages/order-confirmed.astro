@@ -1,0 +1,73 @@
+---
+/** Landing page after /api/order/ accepts an order. The order number and the
+ *  chosen payment method arrive in the query string; the office and the buyer
+ *  both already have the email. Noindex and absent from the sitemap. */
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { SITE } from '../data/site';
+import { PAYMENT_METHODS, HANDLING_DAYS, CART_KEY, SITE_EMAIL } from '../lib/order';
+
+const pay = Object.fromEntries(PAYMENT_METHODS.map((method) => [method.id, method.detail]));
+const cfg = { pay, key: CART_KEY };
+---
+<Base
+  title="Order Received | The Cone Sleeves"
+  description="Your custom sleeve order has reached The Cone Sleeves. We email a free digital proof before anything is printed."
+  path="/order-confirmed/"
+  noindex={true}
+  hideCta={true}
+  crumbs={[{ name: 'Order received', path: '/order-confirmed/' }]}
+>
+  <section class="section">
+    <div class="container-narrow oc">
+      <span class="oc__mark" aria-hidden="true"><Icon name="check" size={28} /></span>
+      <p class="eyebrow eyebrow-line" style="justify-content:center">Order received</p>
+      <h1>Thank you, your order is in</h1>
+      <p class="oc__lede">
+        Your order is with our production team and a copy is on its way to your inbox. Keep the order
+        number below for any question about it.
+      </p>
+      <p class="order-ref" data-ref hidden>
+        <span class="order-ref__label">Your order number</span>
+        <strong class="order-ref__value" data-ref-value></strong>
+      </p>
+
+      <div class="card oc__steps">
+        <h2 style="font-size:var(--step-1)">What happens next</h2>
+        <ol class="p-steps">
+          <li><b>We check the artwork and send a free digital proof</b> within one business day, with the shipping cost for your address. If a file is missing we ask for it first.</li>
+          <li><b>You approve the proof, or ask for changes.</b> Nothing is printed before you approve it.</li>
+          <li><b>Payment.</b> <span data-pay>{pay.paypal}</span></li>
+          <li><b>Production and delivery.</b> Production takes {HANDLING_DAYS[0]} to {HANDLING_DAYS[1]} business days, then your order ships with tracking. Our <a href="/terms-conditions/">terms and conditions</a> cover production, delivery and returns.</li>
+        </ol>
+      </div>
+
+      <div class="oc__actions">
+        <a class="btn btn-primary btn-lg" href="/custom-food-sleeves/">Browse all products <Icon name="arrow" size={17} /></a>
+        <a class="btn btn-ghost btn-lg" href="/">Back to home</a>
+      </div>
+      <p class="oc__contact">
+        Questions? Call <a href={`tel:${SITE.phone}`}>{SITE.phone}</a> or email
+        <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a> and quote your order number.
+      </p>
+    </div>
+  </section>
+  <script type="application/json" id="order-confirmed-config" set:html={JSON.stringify(cfg)} />
+  <script src="/scripts/order-confirmed.js" defer is:inline></script>
+</Base>
+
+<style>
+  .oc { text-align: center; }
+  .oc__mark { display: inline-grid; place-items: center; width: 64px; height: 64px; border-radius: 999px; background: var(--mint-100); color: var(--mint-600); margin-bottom: var(--sp-4); }
+  .oc__lede { color: var(--ink-600); font-size: var(--step-1); max-width: 52ch; margin: 0 auto var(--sp-5); }
+  .order-ref { display: inline-grid; gap: 0.15rem; margin: 0 auto var(--sp-6); padding: 1rem 1.75rem; background: var(--surface); border: 1.5px solid var(--coral-300); border-radius: var(--radius-lg); }
+  .order-ref__label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-500); }
+  .order-ref__value { font-family: var(--font-display); font-size: 1.7rem; color: var(--coral-600); letter-spacing: 0.04em; }
+  .oc__steps { text-align: left; max-width: 44rem; margin: 0 auto var(--sp-6); }
+  .oc__steps .p-steps { margin-top: var(--sp-3); padding-left: 1.1rem; display: grid; gap: 0.55rem; color: var(--ink-600); font-size: 0.95rem; }
+  .oc__steps b { color: var(--ink-900); }
+  .oc__steps a { color: var(--coral-600); font-weight: 600; }
+  .oc__actions { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; margin-bottom: var(--sp-5); }
+  .oc__contact { color: var(--ink-500); font-size: 0.92rem; }
+  .oc__contact a { color: var(--coral-600); font-weight: 600; }
+</style>

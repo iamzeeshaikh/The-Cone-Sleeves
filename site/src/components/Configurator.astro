@@ -12,6 +12,7 @@
  * customer can still change it.
  */
 import Icon from './Icon.astro';
+import FormSeals from './FormSeals.astro';
 import { GROUPS, productsInGroup } from '../data/nav';
 import { FACTS } from '../data/types';
 
@@ -342,6 +343,7 @@ const ADDONS = [
             <Icon name="arrow" size={16} />
           </button>
         </div>
+        <FormSeals />
       </form>
 
       <aside class="cfg-summary">
@@ -359,7 +361,7 @@ const ADDONS = [
         <ul class="cfg-included">
           <li><Icon name="check" size={14} />Dieline built to your item, free</li>
           <li><Icon name="check" size={14} />Digital proof before anything prints</li>
-          <li><Icon name="check" size={14} />Written price, no obligation</li>
+          <li><Icon name="check" size={14} />Clear price, no obligation</li>
         </ul>
 
         <p class="cfg-sum-note">

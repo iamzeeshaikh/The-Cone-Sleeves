@@ -5,6 +5,7 @@
  * routing, honeypots and thank-you redirect keep working unchanged.
  */
 import Icon from './Icon.astro';
+import FormSeals from './FormSeals.astro';
 import { SITE } from '../data/site';
 
 interface Props {
@@ -23,7 +24,7 @@ interface Props {
 const {
   product = '',
   heading = 'Get a free quote',
-  intro = 'Send your size, quantity and artwork. We reply with a written price and a free digital proof.',
+  intro = 'Send your size, quantity and artwork. We reply with a price and a free digital proof.',
   compact = false,
   featured = false,
 } = Astro.props as Props;
@@ -100,6 +101,8 @@ const {
     <span data-submit-label>Send my request</span>
     <Icon name="arrow" size={17} />
   </button>
+
+  <FormSeals />
 
   <ul class="qf-assure">
     <li><Icon name="check" size={13} />{SITE.replyPromise}</li>

@@ -20,6 +20,7 @@ import Gallery from '../components/Gallery.astro';
 import StatsBand from '../components/StatsBand.astro';
 import OptionShowcase from '../components/OptionShowcase.astro';
 import Configurator from '../components/Configurator.astro';
+import OrderBox from '../components/OrderBox.astro';
 import { ALL_PRODUCTS, getProduct } from '../data/products';
 import { productBySlug } from '../data/nav';
 import { SITE } from '../data/site';
@@ -29,7 +30,7 @@ import {
   PRICE_CURRENCY,
   UNIT_PRICE_SCHEMA,
   priceValidUntil,
-  unitPriceLabel,
+  unitNoun,
 } from '../data/pricing';
 
 /** Computed once per build so the offer never carries a stale date. */
@@ -186,23 +187,7 @@ const schema = [
           }
         </ul>
 
-        {/* Rendered from the same constant the Offer reads, so the price in the
-            schema and the price the reader sees can never drift apart. */}
-        <p class="p-price">
-          <span class="p-price-figure">{unitPriceLabel(product.group)}</span>
-          <span class="p-price-note">Volume pricing from 500 units &middot; final price on your quote</span>
-        </p>
-
-        <div class="p-actions">
-          <a class="btn btn-primary btn-lg" href="#quote">
-            Get a Free Quote
-            <Icon name="arrow" size={17} />
-          </a>
-          <a class="btn btn-ghost btn-lg" href={`tel:${SITE.phone}`}>
-            <Icon name="phone" size={16} />
-            {SITE.phone}
-          </a>
-        </div>
+        <OrderBox product={nav.label} slug={product.slug} unit={unitNoun(product.group)} />
       </div>
 
       <div class="p-media">
@@ -354,7 +339,7 @@ const schema = [
         <h3 style="font-size:var(--step-1)">How the order runs</h3>
         <ol class="p-steps">
           <li>You send sizes, quantity and artwork, or just a photo of the item.</li>
-          <li>We build the dieline and come back with a written price.</li>
+          <li>We build the dieline and come back with a price.</li>
           <li>You approve a digital proof with your artwork laid on it.</li>
           <li>We print, cut and ship, with tracking on the carton.</li>
         </ol>
@@ -427,7 +412,7 @@ const schema = [
     display: grid;
     gap: clamp(2rem, 4vw, 3.5rem);
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-    align-items: center;
+    align-items: start;
   }
 
   .p-lead {

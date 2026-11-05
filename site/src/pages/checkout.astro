@@ -1,0 +1,183 @@
+---
+/** Checkout for the product-page order box. No card is taken here: the order
+ *  is emailed to the office and paid by PayPal invoice or bank transfer after
+ *  the free digital proof, or cash on delivery in the US and Canada. Lines
+ *  live in localStorage (public/scripts/checkout.js); /api/order/ re-prices
+ *  every line from src/lib/order.ts. Shipping is confirmed on the invoice
+ *  because the site states no rate. Noindex and absent from the sitemap. */
+import Base from '../layouts/Base.astro';
+import PayBadge from '../components/PayBadge.astro';
+import TrustSeals from '../components/TrustSeals.astro';
+import { SITE } from '../data/site';
+import {
+  UNIT_PRICE, UNIT_PRICE_TEXT, PACK_QTY, MAX_QTY, SHIP_COUNTRIES, COD_COUNTRIES, PAYMENT_METHODS, CATALOG_NAMES, CATALOG_UNITS, CART_KEY,
+  HANDLING_DAYS, SITE_EMAIL, SITE_PHONE,
+} from '../lib/order';
+
+const cfg = {
+  key: CART_KEY, catalog: CATALOG_NAMES, units_by_slug: CATALOG_UNITS, unit: UNIT_PRICE, pack: PACK_QTY, max: MAX_QTY, cod: COD_COUNTRIES,
+  symbol: '$', currency: 'USD', units: 'pieces', unit_word: 'piece', path: '/{slug}/', checkout: '/checkout/',
+  api: '/api/order/', confirmed: '/order-confirmed/', browse: '/custom-food-sleeves/', phone: SITE_PHONE, email: SITE_EMAIL,
+};
+---
+<Base
+  title="Checkout | The Cone Sleeves"
+  description={`Order custom printed sleeves and trays at ${UNIT_PRICE_TEXT} per piece in runs of ${PACK_QTY}. Pay by invoice after you approve your free proof, or cash on delivery in the US and Canada.`}
+  path="/checkout/"
+  noindex={true}
+  hideCta={true}
+  crumbs={[{ name: 'Checkout', path: '/checkout/' }]}
+>
+  <section class="section">
+    <div class="container">
+      <ol class="crumbs">
+        <li><a href="/">Home</a></li>
+        <li aria-current="page">Checkout</li>
+      </ol>
+      <p class="eyebrow eyebrow-line">Checkout</p>
+      <h1>Your order</h1>
+      <p class="checkout__lede">
+        Every sleeve and tray is {UNIT_PRICE_TEXT}, in runs of {PACK_QTY}. Nothing is printed or paid before you approve a free
+        digital proof, and the shipping cost for your address comes with that proof.
+      </p>
+
+      <form id="checkout-form" class="checkout" method="post" action="/api/order/" enctype="multipart/form-data" novalidate>
+        <div class="checkout__main">
+          <div class="checkout__card">
+            <h2><span class="checkout__num">1</span> Your details</h2>
+            <div class="checkout__row">
+              <div class="field">
+                <label for="co-name">Full name *</label>
+                <input type="text" id="co-name" name="name" autocomplete="name" required maxlength="120" />
+                <span class="field__error" hidden></span>
+              </div>
+              <div class="field">
+                <label for="co-business">Business name</label>
+                <input type="text" id="co-business" name="company" autocomplete="organization" maxlength="140" />
+              </div>
+            </div>
+            <div class="checkout__row">
+              <div class="field">
+                <label for="co-email">Email *</label>
+                <input type="email" id="co-email" name="email" autocomplete="email" required maxlength="160" />
+                <span class="field__error" hidden></span>
+              </div>
+              <div class="field">
+                <label for="co-phone">Phone *</label>
+                <input type="tel" id="co-phone" name="phone" autocomplete="tel" required maxlength="40" />
+                <span class="field__error" hidden></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="checkout__card">
+            <h2><span class="checkout__num">2</span> Delivery address</h2>
+            <p class="checkout__muted">We ship worldwide with tracking. Online orders go to the United States, United Kingdom, Canada and Australia; the shipping cost for your address is confirmed on your invoice. Delivery time depends on the carrier and destination.</p>
+            <div class="field">
+              <label for="co-country">Country *</label>
+              <select id="co-country" name="country" autocomplete="country" required>
+                {SHIP_COUNTRIES.map((country) => <option value={country.code}>{country.name}</option>)}
+              </select>
+            </div>
+            <div class="field">
+              <label for="co-address1">Street address *</label>
+              <input type="text" id="co-address1" name="address1" autocomplete="address-line1" required maxlength="200" />
+              <span class="field__error" hidden></span>
+            </div>
+            <div class="field">
+              <label for="co-address2">Apartment, suite or unit</label>
+              <input type="text" id="co-address2" name="address2" autocomplete="address-line2" maxlength="200" />
+            </div>
+            <div class="checkout__row">
+              <div class="field">
+                <label for="co-city">City *</label>
+                <input type="text" id="co-city" name="city" autocomplete="address-level2" required maxlength="100" />
+                <span class="field__error" hidden></span>
+              </div>
+              <div class="field">
+                <label for="co-region">State, province or county</label>
+                <input type="text" id="co-region" name="region" autocomplete="address-level1" maxlength="60" />
+              </div>
+            </div>
+            <div class="checkout__row">
+              <div class="field">
+                <label for="co-postal">ZIP or postcode *</label>
+                <input type="text" id="co-postal" name="postal" autocomplete="postal-code" required maxlength="20" />
+                <span class="field__error" hidden></span>
+              </div>
+            </div>
+          </div>
+
+          <fieldset class="checkout__card">
+            <legend><h2><span class="checkout__num">3</span> Payment</h2></legend>
+            <p class="checkout__muted">No card is taken on this site. Choose how we invoice you after the proof is approved.</p>
+            <div class="pay-choice">
+              {PAYMENT_METHODS.map((method, index) => (
+                <label>
+                  <input type="radio" id={`co-pay-${method.id}`} name="payment" value={method.id} checked={index === 0} />
+                  <span><strong>{method.name}</strong><small>{method.detail}</small></span>
+                </label>
+              ))}
+            </div>
+            <PayBadge />
+          </fieldset>
+
+          <div class="checkout__card">
+            <h2><span class="checkout__num">4</span> Artwork and notes</h2>
+            <p class="checkout__muted">Optional now. You can also send artwork by email after ordering, and our team asks for anything missing before the proof.</p>
+            <div class="field">
+              <label for="co-artwork">Artwork or logo</label>
+              <input type="file" id="co-artwork" name="artwork" accept=".pdf,.ai,.eps,.svg,.psd,.jpg,.jpeg,.png,.webp,.zip" />
+              <span class="checkout__hint">PDF, AI, EPS, PSD, JPG, PNG or ZIP. Up to 12 MB.</span>
+            </div>
+            <div class="field">
+              <label for="co-notes">Cone or item size, board, print colors or deadline</label>
+              <textarea id="co-notes" name="notes" rows="4" maxlength="3000" placeholder="The cone or cup you serve, board and finish, print colors, the date you need delivery"></textarea>
+            </div>
+          </div>
+
+          <div class="hp" aria-hidden="true">
+            <label for="co-company-website">Leave this field empty</label>
+            <input type="text" id="co-company-website" name="company_website" tabindex="-1" autocomplete="off" />
+          </div>
+          <input type="hidden" name="submitted_at" value="" />
+          <input type="hidden" name="source_url" value="" />
+          <input type="hidden" name="items" value="[]" />
+        </div>
+
+        <aside class="checkout__side">
+          <div class="checkout__card checkout__summary" data-order-summary>
+            <h2>Order summary</h2>
+            <p class="checkout__muted"><span data-order-count>0 pieces</span> at {UNIT_PRICE_TEXT} each</p>
+            <table class="olines">
+              <tbody data-lines>
+                <tr><td colspan="2" class="olines__empty">Your order is empty. <a href="/custom-food-sleeves/">Choose a product</a> to add it here.</td></tr>
+              </tbody>
+            </table>
+            <table class="osum">
+              <tbody>
+                <tr><td>Shipping</td><td class="r quoted">Confirmed on your invoice</td></tr>
+                <tr><th scope="row">Goods total</th><td class="r" data-grand>$0.00</td></tr>
+              </tbody>
+            </table>
+            <p class="checkout__hint">
+              Prices in US dollars. Production {HANDLING_DAYS[0]} to {HANDLING_DAYS[1]} business days after proof approval and
+              payment, then shipped with tracking.
+            </p>
+            <p class="form-status" data-status role="status" aria-live="polite" hidden></p>
+            <button type="submit" class="btn btn-primary btn-lg btn-block checkout__place" data-place disabled>Place order</button>
+            <PayBadge />
+            <TrustSeals />
+            <p class="checkout__hint">
+              By placing the order you agree to our <a href="/terms-conditions/">terms and conditions</a>, which cover production,
+              delivery and returns. Questions? Call <a href={`tel:${SITE.phone}`}>{SITE.phone}</a> or email
+              <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a>.
+            </p>
+          </div>
+        </aside>
+      </form>
+    </div>
+  </section>
+  <script type="application/json" id="site-checkout-config" set:html={JSON.stringify(cfg)} />
+  <script src="/scripts/checkout.js" defer is:inline></script>
+</Base>

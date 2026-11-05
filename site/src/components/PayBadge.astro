@@ -1,0 +1,16 @@
+---
+/** Payment marks under a submit button. Every order is paid on a PayPal
+ *  invoice, which takes PayPal balances, cards, Apple Pay and Google Pay. */
+const cards = [
+  ['visa', 'Visa'],
+  ['mastercard', 'Mastercard'],
+  ['amex', 'American Express'],
+  ['discover', 'Discover'],
+  ['apple-pay', 'Apple Pay'],
+  ['google-pay', 'Google Pay'],
+];
+---
+<div class="paybadge">
+  <span class="paybadge__pp"><img src="/badges/paypal.svg" alt="" width="20" height="20" loading="lazy" decoding="async" /><span>We accept <b>PayPal</b></span></span>
+  <span class="paybadge__cards"><span class="paybadge__logos">{cards.map(([file, name]) => <img src={`/badges/${file}.svg`} alt={name} width="40" height="25" loading="lazy" decoding="async" />)}</span><span>Pay by card through PayPal</span></span>
+</div>

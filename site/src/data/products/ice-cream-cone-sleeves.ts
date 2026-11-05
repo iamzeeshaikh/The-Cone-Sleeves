@@ -158,7 +158,7 @@ export const product: Product = {
     {
       h2: 'Sizing, artwork and what happens after you order',
       html: `<p>Send whatever you have. If you already own a print-ready file, send the PDF, AI or EPS at 300 dpi and we will check bleed, safe margins and color build before anything goes to press. If you only have a logo and an idea, our team lays out the sleeve for you at no cost.</p>
-      <p>Once artwork is settled you get a digital proof showing the flat dieline and a mock-up on the cone. Nothing prints until you approve it in writing. Production then runs 6–7 business days, or 3–4 on a rush, and we ship flat-packed with tracking.</p>
+      <p>Once artwork is settled you get a digital proof showing the flat dieline and a mock-up on the cone. Nothing prints until you approve it. Production then runs 6–7 business days, or 3–4 on a rush, and we ship flat-packed with tracking.</p>
       <p>For a first order it is worth reading our short guide on <a href="/blog/artwork-setup-for-printed-sleeves/">preparing artwork for printed sleeves</a>, which covers the three file problems that cause almost every proofing delay.</p>`,
     },
   ],
