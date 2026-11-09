@@ -101,7 +101,7 @@ export const product: Product = {
       text: 'Scoops, cartons and cones all quote within the same range, so the decision can be about service rather than cost.',
     },
     {
-      title: 'Short runs for specials',
+      title: 'MOQ 500 for specials',
       text: 'Five hundred pieces covers a loaded-fries special or a match-day print without a pallet of leftovers.',
     },
   ],

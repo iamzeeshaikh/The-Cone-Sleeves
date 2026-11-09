@@ -29,9 +29,9 @@ const UNIT_NOUN: Record<ProductGroup, string> = {
 
 export const unitNoun = (group: ProductGroup) => UNIT_NOUN[group];
 
-/** Visible on-page wording, e.g. "From $0.50 per sleeve". */
+/** Visible on-page wording, e.g. "Starting from $0.50 per sleeve". */
 export const unitPriceLabel = (group: ProductGroup) =>
-  `From $${UNIT_PRICE.toFixed(2)} per ${UNIT_NOUN[group]}`;
+  `Starting from $${UNIT_PRICE.toFixed(2)} per ${UNIT_NOUN[group]}`;
 
 /**
  * `priceValidUntil` one year from the build, computed rather than hard-coded so

@@ -94,7 +94,7 @@ export const product: Product = {
       text: 'A banded burger travels upright in a bag without a clamshell, saving space on multi-order runs from a ghost kitchen.',
     },
     {
-      title: 'Short runs welcome',
+      title: 'MOQ 500 per design',
       text: 'Five hundred pieces covers a limited-run burger, a festival weekend or a single truck without committing to a pallet.',
     },
   ],

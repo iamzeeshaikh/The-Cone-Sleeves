@@ -143,7 +143,7 @@ export const POST: APIRoute = async ({ request }) => {
 
   const officeText = [
     `PAYMENT: ${payLine}`, spamLine, `Order ${ref}`, '', itemText,
-    `Goods total: ${money(total)} for ${units.toLocaleString('en-US')} pieces at ${money(UNIT_PRICE)} each; shipping to be quoted on the invoice`, '',
+    `Goods total: ${money(total)} for ${units.toLocaleString('en-US')} pieces at ${money(UNIT_PRICE)} per piece; shipping to be quoted on the invoice`, '',
     `Name: ${v.name}`, v.company ? `Business: ${v.company}` : '', `Email: ${v.email}`, `Phone: ${v.phone}`,
     '', 'Ship to:', address, '',
     v.notes ? `Notes: ${v.notes}` : '', fileNote, attachments.length ? `Attached: ${attachments.map((file) => file.filename).join(', ')}` : 'No artwork attached.',

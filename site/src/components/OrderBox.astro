@@ -1,6 +1,6 @@
 ---
 /** Product-page order box in the hero. One price for every product: $0.50 per
- *  sleeve (or tray) in runs of 500, the MOQ the site already states — the
+ *  sleeve (or tray), minimum order 500, the MOQ the site already states — the
  *  same figures the Product JSON-LD Offer reads from src/data/pricing.ts.
  *  "Add to order" keeps the line in localStorage (public/scripts/order.js) and
  *  opens /checkout/; without JavaScript the form still lands on
@@ -18,7 +18,7 @@ const formId = `order-${slug}`;
 ---
 <div class="orderbox" id="order">
   <p class="orderbox__from" id={`${formId}-heading`}><strong>Starting from {UNIT_PRICE_TEXT} per {unit}</strong></p>
-  <p class="orderbox__copy">Printed with your artwork, in runs of {PACK_QTY}. Size, board and finish are confirmed on your free digital proof; the shipping cost for your address comes with it.</p>
+  <p class="orderbox__copy">Printed with your artwork. Minimum order (MOQ) {PACK_QTY} pieces per design. Size, board and finish are confirmed on your free digital proof; the shipping cost for your address comes with it.</p>
   <form method="get" action="/checkout/" data-order-box data-slug={slug} data-unit={UNIT_PRICE} data-cart-key={CART_KEY}
     aria-labelledby={`${formId}-heading`}>
     <input type="hidden" name="add" value={slug} />

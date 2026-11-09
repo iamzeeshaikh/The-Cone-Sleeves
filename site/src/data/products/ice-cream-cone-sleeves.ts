@@ -117,7 +117,7 @@ export const product: Product = {
       text: 'Kraft and recycled board options go in the paper stream, which matters where local rules restrict plastic service ware.',
     },
     {
-      title: 'Short runs welcome',
+      title: 'MOQ 500 per design',
       text: 'Five hundred pieces is enough to test a design, run a summer promotion or fit out a single kiosk.',
     },
   ],
@@ -166,7 +166,7 @@ export const product: Product = {
   faqs: [
     {
       q: 'What is the minimum order for ice cream cone sleeves?',
-      a: 'Five hundred pieces per design. That is deliberately low so a single shop can test artwork or run a seasonal flavor without committing to a pallet. Volume pricing starts at 1,000 pieces and improves again at higher quantities.',
+      a: 'The minimum order (MOQ) is 500 pieces per design, enough for a single shop to test artwork or run a seasonal flavor without committing to a pallet. Volume pricing starts at 1,000 pieces and improves again at higher quantities.',
     },
     {
       q: 'Will the sleeve fit my cones?',

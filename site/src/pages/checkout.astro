@@ -22,7 +22,7 @@ const cfg = {
 ---
 <Base
   title="Checkout | The Cone Sleeves"
-  description={`Order custom printed sleeves and trays at ${UNIT_PRICE_TEXT} per piece in runs of ${PACK_QTY}. Pay by invoice after you approve your free proof, or cash on delivery in the US and Canada.`}
+  description={`Order custom printed sleeves and trays starting from ${UNIT_PRICE_TEXT} per piece, minimum order ${PACK_QTY} pieces. Pay by invoice after you approve your free proof, or cash on delivery in the US and Canada.`}
   path="/checkout/"
   noindex={true}
   hideCta={true}
@@ -37,7 +37,7 @@ const cfg = {
       <p class="eyebrow eyebrow-line">Checkout</p>
       <h1>Your order</h1>
       <p class="checkout__lede">
-        Every sleeve and tray is {UNIT_PRICE_TEXT}, in runs of {PACK_QTY}. Nothing is printed or paid before you approve a free
+        Every sleeve and tray is starting from {UNIT_PRICE_TEXT} per piece, minimum order (MOQ) {PACK_QTY} pieces per design. Nothing is printed or paid before you approve a free
         digital proof, and the shipping cost for your address comes with that proof.
       </p>
 
@@ -148,7 +148,7 @@ const cfg = {
         <aside class="checkout__side">
           <div class="checkout__card checkout__summary" data-order-summary>
             <h2>Order summary</h2>
-            <p class="checkout__muted"><span data-order-count>0 pieces</span> at {UNIT_PRICE_TEXT} each</p>
+            <p class="checkout__muted"><span data-order-count>0 pieces</span> at {UNIT_PRICE_TEXT} per piece</p>
             <table class="olines">
               <tbody data-lines>
                 <tr><td colspan="2" class="olines__empty">Your order is empty. <a href="/custom-food-sleeves/">Choose a product</a> to add it here.</td></tr>

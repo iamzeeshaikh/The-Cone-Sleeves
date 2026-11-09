@@ -105,7 +105,7 @@ export const product: Product = {
       text: 'Printed with inks rated for direct contact with dry and frozen food, on stock intended for food service.',
     },
     {
-      title: 'Short runs welcome',
+      title: 'MOQ 500 per design',
       text: 'Five hundred pieces is enough to trial a design or run a seasonal flavor without committing to a pallet.',
     },
   ],
