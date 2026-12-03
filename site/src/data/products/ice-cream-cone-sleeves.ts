@@ -161,6 +161,19 @@ export const product: Product = {
       <p>Once artwork is settled you get a digital proof showing the flat dieline and a mock-up on the cone. Nothing prints until you approve it. Production then runs 6–7 business days, or 3–4 on a rush, and we ship flat-packed with tracking.</p>
       <p>For a first order it is worth reading our short guide on <a href="/blog/artwork-setup-for-printed-sleeves/">preparing artwork for printed sleeves</a>, which covers the three file problems that cause almost every proofing delay.</p>`,
     },
+    {
+      h2: 'Paper wrap, cardboard sleeve or unlaminated board',
+      html: `<p>Board color is one decision. Weight and build are another, and they decide how the sleeve feels in the hand and how long it lasts against melt.</p>
+      <table>
+        <thead><tr><th>Build</th><th>Stock</th><th>How it holds the cone</th><th>Best for</th></tr></thead>
+        <tbody>
+          <tr><td>Paper wrap</td><td>Food-safe paper, about 60–120 gsm</td><td>Rolled tight to the cone, flexible</td><td>High-volume counters, cones eaten within minutes</td></tr>
+          <tr><td>Cardboard sleeve</td><td>SBS, kraft or recycled board, 250–350 gsm</td><td>Stiff, glued or interlocking seam</td><td>Branded programs, cones carried down the street</td></tr>
+          <tr><td>Unlaminated board</td><td>Recycled board or unbleached kraft, 250–320 gsm</td><td>Stiff, no plastic film on the surface</td><td>One or two color logos, a plain uncoated look</td></tr>
+        </tbody>
+      </table>
+      <p>Heavier is not always better. A very stiff sleeve on a small kids cone can crack the wafer as staff push it in, so we match the weight to the cone and to how long customers hold it. Paper and board versions can share one dieline once your cone is measured. For a thinner, looser wrap that folds around the top of the cone, see our <a href="/custom-ice-cream-cone-wrappers/">printed ice cream cone wrappers</a>.</p>`,
+    },
   ],
 
   faqs: [

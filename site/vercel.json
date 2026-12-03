@@ -714,6 +714,36 @@
       "source": "/blog/feed/",
       "destination": "/feed/",
       "statusCode": 301
+    },
+    {
+      "source": "/custom-paper-cone-sleeves",
+      "destination": "/ice-cream-cone-sleeves/",
+      "statusCode": 301
+    },
+    {
+      "source": "/custom-paper-cone-sleeves/",
+      "destination": "/ice-cream-cone-sleeves/",
+      "statusCode": 301
+    },
+    {
+      "source": "/custom-cardboard-cone-sleeves",
+      "destination": "/ice-cream-cone-sleeves/",
+      "statusCode": 301
+    },
+    {
+      "source": "/custom-cardboard-cone-sleeves/",
+      "destination": "/ice-cream-cone-sleeves/",
+      "statusCode": 301
+    },
+    {
+      "source": "/custom-eco-friendly-cone-sleeves",
+      "destination": "/ice-cream-cone-sleeves/",
+      "statusCode": 301
+    },
+    {
+      "source": "/custom-eco-friendly-cone-sleeves/",
+      "destination": "/ice-cream-cone-sleeves/",
+      "statusCode": 301
     }
   ],
   "rewrites": [

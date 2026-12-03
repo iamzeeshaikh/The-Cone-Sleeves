@@ -40,7 +40,7 @@ export const product: Product = {
   gallery: [
     {
       src: '/media/lib/custom-fries-sleeves/custom-fries-sleeves-packaging.jpg',
-      alt: 'Fry scoop printed with a photograph of fries on a grey backdrop',
+      alt: 'Fry scoop printed with a photograph of fries on a gray backdrop',
     },
     {
       src: '/media/lib/french-fries-holder-paper/custom-french-fries-holder-paper.jpg',
@@ -90,7 +90,7 @@ export const product: Product = {
     },
     {
       title: 'Stands up in a bag',
-      text: 'A squared base keeps the holder upright inside a takeaway bag, which is what stops fries arriving at the bottom of it.',
+      text: 'A squared base keeps the holder upright inside a takeout bag, which is what stops fries arriving at the bottom of it.',
     },
     {
       title: 'Big printing area',
@@ -117,29 +117,53 @@ export const product: Product = {
 
   sections: [
     {
-      h2: 'Scoop, carton or cone',
-      html: `<p>A scoop is open at the front, so the fries are visible and easy to grab. It is the fastest to fill and the shape most people picture when they think of a fry holder.</p>
-<p>A squared carton holds more, stands better in a bag and keeps heat longer because less of the portion is exposed. It costs slightly more board and is the sensible choice where delivery is a real part of the business.</p>
-<p>A cone is the outlier: cheap, distinctive, and excellent for a walking crowd, but awkward to set down. Street food stalls love them and sit-down venues rarely do. Kitchens that also serve churros or fried snacks often reuse the same cone dieline for both.</p>`,
+      h2: 'Scoop, carton or cone: three ways to serve fries',
+      html: `<p>The shape changes how fast staff can fill it, how the portion looks and whether it survives a delivery bag. Pick it from how your fries leave the counter.</p>
+      <table>
+        <thead><tr><th>Shape</th><th>Fill speed</th><th>In a takeout bag</th><th>Suits</th></tr></thead>
+        <tbody>
+          <tr><td>Scoop</td><td>Fastest, open front</td><td>Tips if the bag tilts</td><td>Burger bars, counters, eat-in</td></tr>
+          <tr><td>Squared carton</td><td>Slightly slower</td><td>Stands upright, keeps heat longer</td><td>Delivery, loaded fries, larger portions</td></tr>
+          <tr><td>Rolled cone</td><td>Fast, ships pre-rolled</td><td>Hard to set down</td><td>Street food, markets, walking crowds</td></tr>
+        </tbody>
+      </table>
+      <p>All three quote within the same price band, so the choice can be about service rather than cost. Kitchens that also fry churros or snacks often reuse one cone dieline for both menus.</p>`,
     },
     {
-      h2: 'Sizing to a portion weight',
-      html: `<p>Most fry packaging is bought by name — regular, large, jumbo — and those names mean nothing between suppliers. The number that matters is the weight of cooked fries you intend to serve.</p>
-<p>Tell us that weight and we will size the holder so a correct portion reaches the rim. It sounds like a detail, but a holder that is 20 percent too big makes every serving look mean, and one that is too small has staff overfilling and losing fries on the counter.</p>
-<p>Where you sell two sizes, running both dielines together in one order is cheaper than two orders later, and both stay on file for reprints.</p>`,
+      h2: 'Sizing a fries sleeve to the portion you serve',
+      html: `<p>Regular, large and jumbo mean different things at every supplier. The figure that matters is the weight of cooked fries you put in the holder.</p>
+      <ol>
+        <li>Weigh one cooked portion exactly as staff serve it, in grams or ounces.</li>
+        <li>Do the same for each size on your menu.</li>
+        <li>Send the weights with your quantity. The minimum is 500 pieces per design, with volume pricing from 1,000.</li>
+        <li>We size each holder so a correct portion reaches the rim, and show it on a free digital proof.</li>
+        <li>Production runs 6–7 business days after approval, or 3–4 days on a rush.</li>
+      </ol>
+      <p>A holder that is too big makes every serving look small, and one that is too tight has staff overfilling and dropping fries on the counter. Two sizes run together in one order cost less than two separate orders, and both dielines stay on file for reprints.</p>`,
     },
     {
-      h2: 'Printing that survives hot oil',
-      html: `<p>Fries go into the holder straight from a fryer, and steam is what lifts cheap ink. Everything here is printed with inks rated for hot food contact on a board treated to resist grease, so the design does not blotch as the portion cools.</p>
-<p>Photographic artwork of the product is popular but works against you at small sizes; a picture of fries on a holder full of fries adds nothing. Flat brand color with a strong logo reads better across a counter.</p>
-<p>If your fries are served alongside other items in a printed set, matching the sleeve to <a href="/custom-burger-sleeves/">printed wraps for burgers and sliders</a> keeps a meal looking like one product rather than three.</p>`,
+      h2: 'Loaded fries, sauce and grease',
+      html: `<p>Plain fries are easy. Loaded fries, poutine and cheese fries are where a cheap holder gives up, so tell us what goes on top when you ask for a quote.</p>
+      <ul>
+        <li><strong>Plain or seasoned fries:</strong> a scoop on grease-resistant white or kraft board, 280–350 gsm.</li>
+        <li><strong>Cheese sauce or gravy:</strong> a squared carton, because the higher sides hold wet toppings.</li>
+        <li><strong>Delivery orders:</strong> a carton with a flat base that stays upright in the bag.</li>
+        <li><strong>Kraft versus white:</strong> both resist grease when specified correctly. Kraft hides the oil shadow, so it often looks cleaner late in service.</li>
+      </ul>
+      <p>Very wet loaded fries can outgrow any sleeve. If that is most of your menu, an open tray from our <a href="/custom-food-trays/">range of printed food trays</a> may serve you better than a scoop.</p>`,
+    },
+    {
+      h2: 'Artwork that reads across a counter',
+      html: `<p>The front face of a scoop is one of the biggest flat print areas in fast-food packaging, and it sits at eye level while the customer eats. Use it for the brand rather than for a picture of the food.</p>
+      <p>Photos of fries on a holder already full of fries add little at this size. Flat brand color, a strong logo and one short line of text read better from across a room. A single-color logo on kraft is the lowest-cost print, and Pantone spot colors keep a brand red the same on every reprint.</p>
+      <p>Fries are rarely sold alone. Laying the holder out on the same colors as <a href="/custom-burger-sleeves/">printed wraps for burgers and sliders</a> makes the meal on the tray look like one set rather than three unrelated pieces.</p>`,
     },
   ],
 
   faqs: [
     {
       q: 'Do fries sleeves arrive flat or already formed?',
-      a: 'Scoops and cartons usually ship flat and pop into shape in one motion, which saves a great deal of storage. Cones normally ship pre-rolled because forming them by hand is slower than it looks. The quote states which you are getting.',
+      a: 'Scoops and cartons usually ship flat and pop into shape in one motion, which saves storage space. Cones normally ship pre-rolled because forming them by hand is slower than it looks. The quote states which you are getting.',
     },
     {
       q: 'How do I know what portion size to order?',
@@ -147,11 +171,11 @@ export const product: Product = {
     },
     {
       q: 'Will the printing hold up to loaded fries with sauce?',
-      a: 'The outside print will. Sauce sits inside the holder, and the treated board resists it long enough for the portion to be eaten. For very wet loaded fries a squared carton is better than a scoop, because the sides are higher and there is less spill.',
+      a: 'The outside print will. Sauce sits inside the holder, and the grease-resistant board holds up long enough for the portion to be eaten. For very wet loaded fries a squared carton is better than a scoop, because the sides are higher.',
     },
     {
       q: 'Can you match my burger packaging?',
-      a: 'Yes, and it is worth doing. Send the artwork from your existing wraps or boxes and we will lay the fry holder out on the same brand colors, so a meal on a tray reads as a set rather than as three unrelated items.',
+      a: 'Yes. Send the artwork from your existing wraps or boxes and we lay the fry holder out on the same brand colors, so a meal on a tray reads as a set rather than as three unrelated items.',
     },
     {
       q: 'Are kraft fry holders as grease-resistant as white ones?',
@@ -160,6 +184,14 @@ export const product: Product = {
     {
       q: 'What is the cheapest option for a high-volume site?',
       a: 'A cone, then a scoop, then a carton. The difference per piece is small, but across a stadium weekend it adds up. Volume pricing starts at 1,000 pieces per design and steps again at higher quantities.',
+    },
+    {
+      q: 'What board weight do custom fries sleeves use?',
+      a: 'Grease-resistant white board or natural kraft in the 280–350 gsm range. Lighter weights suit a small scoop, and heavier ones suit a large carton that has to hold its shape in a delivery bag. The quote names one specific board.',
+    },
+    {
+      q: 'How quickly can printed fries sleeves be made for a game day?',
+      a: 'Production takes 6–7 business days after you approve the free digital proof, or 3–4 business days on a rush. Allow a day for proofing and add delivery time to your address, which comes with the quote.',
     },
   ],
 

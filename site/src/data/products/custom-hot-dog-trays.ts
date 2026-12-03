@@ -15,12 +15,12 @@ export const product: Product = {
   hero: {
     eyebrow: 'Open-top formed trays · Grease-resistant board',
     h1: 'Custom Hot Dog Trays',
-    lead: 'Long, narrow paperboard boats that hold a dressed hot dog without letting chili, onions and cheese escape down the side. Printed to your artwork for stadiums, carts, drive-ins and concession stands.',
-    bullets: ['500 piece minimum', 'Standard and footlong sizes', 'Stacks and nests', 'Free digital proof'],
+    lead: "Paperboard boats cut to the length of your bun, with walls tall enough for chili, slaw and cheese sauce. Printed inside and out for ballparks, carts, drive-ins and concession windows.",
+    bullets: ['500 piece minimum', 'Standard and footlong lengths', 'Nests in sleeves of 50 or 100', 'Free digital proof'],
   },
 
   quickAnswer:
-    'A hot dog tray is an open-top paperboard boat, longer than it is wide, that carries a dressed hot dog and its toppings from the window to the seat. The Cone Sleeves builds them in standard and footlong lengths on food-safe white, kraft or recycled board, from 500 pieces per design, with a free digital proof and 6–7 business day production.',
+    'A custom hot dog tray is an open paperboard boat, about 7 inches long for a standard dog or 11 inches for a footlong, that carries a dressed hot dog from the window to the seat. The Cone Sleeves cuts it to your bun on white SBS, kraft or recycled board, from 500 pieces per design, with a free proof and 6–7 business day production.',
 
   images: [
     {
@@ -58,41 +58,37 @@ export const product: Product = {
 
 
   specs: [
-    { label: 'Capacity', value: 'One dressed hot dog; wider cuts hold a dog plus a small side of fries' },
-    { label: 'Lengths', value: 'Around 7 in for a standard dog and 11 in for a footlong, cut to your bun' },
-    { label: 'Wall style', value: 'Straight or slightly flared side walls, roughly 1–2 in tall for loaded toppings' },
-    { label: 'Board', value: 'White SBS cardstock, natural kraft or recycled board in a heavier tray caliper' },
-    { label: 'Printing', value: 'Full-color CMYK, single-color logo or Pantone spot colors' },
+    { label: 'Lengths', value: 'About 7 in for a 6 in bun, about 11 in for a 10–12 in footlong bun; cut to your own bun' },
+    { label: 'Combo width', value: 'Wider tray with room for the dog plus a side of fries, tots or chips' },
+    { label: 'Walls', value: 'Straight or slightly flared, roughly 1–2 in tall depending on the toppings you serve' },
+    { label: 'Board', value: 'White SBS cardstock, natural kraft or recycled board; heavier caliper on footlong lengths' },
+    { label: 'Printing', value: 'Inside floor and outside walls; full-color CMYK, single-color logo or Pantone spot colors' },
     { label: 'Finish', value: 'Gloss or matte lamination, spot UV, foil stamping, or uncoated' },
     { label: 'Minimum order', value: '500 pieces per design, with volume pricing from 1,000' },
     { label: 'Turnaround', value: '6–7 business days after proof approval; 3–4 day rush on request' },
-    { label: 'Packing', value: 'Nested in sleeves of 50 or 100, flat cartons, shipped worldwide with tracking' },
+    { label: 'Packing', value: 'Nested in sleeves of 50 or 100, packed in flat cartons, shipped worldwide with tracking' },
   ],
 
   features: [
     {
-      title: 'Walls that hold chili',
-      text: 'Side walls are specified tall enough that a chili-cheese dog with onions stays in the tray instead of running over the rim on the walk back.',
-    },
-    {
       title: 'Cut to your bun',
-      text: 'A standard dog rattles in a footlong tray and a footlong hangs out of a standard one. We cut the die to the bun you actually buy.',
+      text: 'A standard dog slides around in a footlong tray and a footlong hangs over a standard one. The die is cut to the bun you actually buy.',
     },
     {
-      title: 'Grease-resistant board',
-      text: 'Board and coating are chosen so the base does not go translucent and soft after a few minutes under a loaded dog.',
+      title: 'Walls set by the menu',
+      text: 'A mustard dog needs a shallow lip. A chili-cheese dog with onions needs a wall that keeps the topping in on the walk back to the seat.',
     },
     {
-      title: 'Nests in a warmer',
-      text: 'Trays nest tightly for storage and stack without wedging, so a runner can pull one at a time during a rush without tearing two out.',
+      title: 'Floor that stays flat',
+      text: 'Footlong trays get a heavier board so the middle does not sag when a customer lifts the tray by one end.',
     },
     {
-      title: 'One-hand carry',
-      text: 'The long, narrow shape lets a customer hold the tray in one hand and a drink in the other, which is how food is eaten at a game.',
+      title: 'Pulls one at a time',
+      text: 'Nesting depth is checked on the dieline, so a runner can pull a single tray from the stack during a rush instead of two stuck together.',
     },
     {
-      title: 'Print the whole boat',
-      text: 'The inside floor and the outside walls both print, so your logo shows in a photo of the food and again in the trash-can shot.',
+      title: 'Printed where people look',
+      text: 'The inside floor shows in photos of the food and the outside walls face the next seat over. Both print from one dieline.',
     },
   ],
 
@@ -103,75 +99,87 @@ export const product: Product = {
     'Cinema and arena kiosks',
     'Fairs, carnivals and festivals',
     'Diners serving baskets',
-    'Catering and corporate cookouts',
+    'Corporate cookouts and catering',
   ],
 
   sections: [
     {
-      h2: 'What a hot dog tray has to survive',
-      html: `<p>A hot dog tray takes more abuse than most disposable serviceware. It is loaded hot, it is carried one-handed, and whatever is on the dog is usually wet. Chili, nacho cheese, relish and grilled onions all sit against the board for the whole time the customer is eating, and warm grease attacks a tray from the inside out.</p>
-      <p>Three things decide whether the tray survives that. <strong>Board caliper</strong> keeps the floor from sagging in the middle when the tray is picked up by one end. <strong>Wall height</strong> decides whether toppings stay put — a shallow tray looks neat empty and fails the moment a Coney dog lands in it. <strong>Grease resistance</strong> keeps the base from going soft and translucent.</p>
-      <p>We spec all three around your actual menu, so tell us what goes on the dog when you ask for a quote. A plain mustard dog and a loaded chili-cheese dog need different trays, and it is cheaper to say so before the die is cut than to re-order later. If you also wrap dogs for takeout, a <a href="/custom-hot-dog-sleeves/">printed hot dog sleeve for handheld service</a> covers the other half of the menu.</p>`,
+      h2: 'Sizing a hot dog tray to the bun you buy',
+      html: `<p>Tray size comes from your bun, not from a catalog number. Measure the bun you buy (or send us one) and the length almost picks itself.</p>
+      <table>
+        <thead><tr><th>Tray</th><th>Approx. length</th><th>Bun it suits</th><th>Typical use</th></tr></thead>
+        <tbody>
+          <tr><td>Standard</td><td>7 in</td><td>6 in bun</td><td>Carts, snack bars, kids menus</td></tr>
+          <tr><td>Footlong</td><td>11 in</td><td>10–12 in bun</td><td>Stadiums, fairs, specialty dogs</td></tr>
+          <tr><td>Combo / wide</td><td>Set by the side</td><td>Any bun plus a side</td><td>Dog and fries in one tray</td></tr>
+        </tbody>
+      </table>
+      <p>The extra inch over the bun leaves room for fingers at each end. A footlong tray also gets a heavier board, because a long floor bends in the middle once it is loaded. If part of your menu is eaten walking, a <a href="/custom-hot-dog-sleeves/">printed hot dog sleeve for handheld service</a> covers those orders with less board.</p>`,
     },
     {
-      h2: 'Standard, footlong or combo: picking the size',
-      html: `<p>Hot dog trays sell in three broad lengths, and the right one is set by your bun, not by the average of the market.</p>
+      h2: 'What goes on the dog decides the wall height',
+      html: `<p>Walls are the part of a hot dog tray that most suppliers leave generic, and toppings are where trays fail. Tell us your wettest menu item and we set the wall and board around it.</p>
       <ul>
-        <li><strong>Standard, around 7 inches</strong> — fits a 6 inch bun with a little room at each end for a customer's fingers. The everyday size for carts and snack bars.</li>
-        <li><strong>Footlong, around 11 inches</strong> — for 10 to 12 inch buns. Needs a slightly heavier board because the longer floor wants to flex in the middle.</li>
-        <li><strong>Combo or wide</strong> — a broader tray that takes the dog down one side and a handful of fries, tots or chips down the other. Popular at stadiums where one tray replaces two.</li>
+        <li><strong>Mustard, ketchup, relish:</strong> a low lip is enough. Keep the board light and the cost down.</li>
+        <li><strong>Grilled onions or peppers:</strong> a medium wall keeps loose toppings from sliding out when the tray tilts.</li>
+        <li><strong>Chili and cheese sauce:</strong> the tallest wall, about 2 in, on a grease-resistant board with lamination.</li>
+        <li><strong>Slaw or kraut:</strong> moisture rather than grease is the problem, so a laminated floor matters more than height.</li>
+        <li><strong>Dog plus fries:</strong> a wide combo tray, with an optional raised divider so the fries stay dry.</li>
       </ul>
-      <p>Send us a bun, a photo of a dressed dog with a ruler beside it, or your bun supplier and product code, and we build the dieline to match. We also check nesting depth at the same time, because trays that fit the food perfectly but stack badly slow down a service window. Volume pricing starts at 1,000 pieces, and our guide to <a href="/blog/bulk-ordering-lead-times-and-moqs/">bulk ordering, lead times and minimums</a> explains how to plan a season's supply.</p>`,
+      <p>Trays that match the rest of the counter look better in a photo. Our <a href="/custom-burger-trays/">printed burger trays for combo baskets</a> run on the same boards and finishes, so one artwork file can cover both.</p>`,
     },
     {
-      h2: 'Tray or sleeve for a hot dog?',
-      html: `<p>Both hold a hot dog, and they are not interchangeable. The question is what is on the dog and where the customer is going with it.</p>
-      <ul>
-        <li><strong>Use a tray</strong> when the dog is dressed. Anything with chili, cheese sauce, slaw, kraut or a pile of onions needs walls and a floor. A tray also carries a side, sits flat on a stadium seat or a car hood, and can be eaten from with a fork.</li>
-        <li><strong>Use a sleeve</strong> when the dog is simple and eaten walking. A sleeve is faster to load, uses less board, takes less storage space behind the counter, and keeps the customer's hand off the bun without the bulk of a tray.</li>
-      </ul>
-      <p>Plenty of operators run both and print them from one artwork file so the counter looks consistent: sleeves at the window for grab-and-go, trays for anything loaded or for combo baskets. If your menu runs wider than hot dogs, matching <a href="/custom-burger-trays/">printed burger trays for combo baskets</a> use the same board and finish so a whole counter reads as one brand.</p>`,
+      h2: 'Ordering custom hot dog trays, step by step',
+      html: `<ol>
+        <li>Send the bun length, or a photo of a dressed dog with a ruler beside it.</li>
+        <li>List your toppings and the quantity. The minimum is 500 pieces per design, and volume pricing starts at 1,000.</li>
+        <li>We build the dieline (length, wall, nesting depth) and send a price.</li>
+        <li>You approve a free digital proof showing both the inside floor and the outside walls.</li>
+        <li>Production takes 6–7 business days after approval, or 3–4 days on a rush.</li>
+        <li>Trays ship nested in sleeves of 50 or 100, packed in flat cartons, with tracking.</li>
+      </ol>
+      <p>Proofing usually takes a day, so allow about two weeks for a first order. A repeat run on the same die goes faster because nothing has to be measured again. For a full season of games or fairs, our guide to <a href="/blog/bulk-ordering-lead-times-and-moqs/">bulk ordering, lead times and minimums</a> shows how to split one quote into several deliveries.</p>`,
     },
     {
-      h2: 'Board, print and finish for wholesale runs',
-      html: `<p>All three of our stocks are food safe and all three take print well. White SBS cardstock gives the brightest base, so photographic art, bright reds and yellows and pastel brand colors all hold true — it is the usual choice for stadium and franchise work. Natural kraft reads as retro and artisan, which suits carts and roadside stands, but ink shifts warmer on brown board so it flatters logos and line art more than photographs. Recycled board sits between the two with a visible flecked texture.</p>
-      <p>For finishing, a laminated tray resists grease and moisture longest and photographs well, while uncoated board is the most recyclable and the easiest to write a flavor or order number on. Spot UV on a matte tray picks a logo out under stadium lighting; foil stamping is the one people notice before they look at the food.</p>
-      <p>Print method follows the artwork: full-color CMYK for anything illustrated or photographic, a single-color logo for the cheapest wholesale run, Pantone spot colors when your brand red has to match the cups and the signage exactly.</p>`,
+      h2: 'Board and finish for trays that sit under grease',
+      html: `<p>A hot dog tray is loaded hot and held for the whole time the food is eaten, so the coating matters as much as the print.</p>
+      <p><strong>White SBS</strong> gives the brightest base for photos and strong brand reds and yellows. It is the usual pick for stadium and franchise work. <strong>Natural kraft</strong> reads as retro and roadside, and ink shifts warmer on it, so it suits a one-color logo better than a photo. <strong>Recycled board</strong> has a visible fleck and prints close to white.</p>
+      <p>Lamination keeps the floor from going soft and see-through under chili or cheese sauce. Uncoated board is fine for plain dogs and takes a marker if staff write order numbers on the tray. Spot UV on a matte tray picks a logo out under stadium lights. If you serve more than hot dogs, the same choices apply across our <a href="/custom-food-trays/">full range of printed food trays</a>.</p>`,
     },
   ],
 
   faqs: [
     {
-      q: 'Do you sell custom hot dog trays wholesale?',
-      a: 'Yes. Every run is made to order, so wholesale is the only way we sell them. The minimum is 500 pieces per design, volume pricing starts at 1,000, and it improves again on stadium and franchise quantities. Ask for a quote with your annual volume and we will price the tiers.',
+      q: 'What length should a custom hot dog tray be for a 6 inch bun?',
+      a: 'About 7 inches. That leaves roughly half an inch at each end for fingers without letting the dog slide around. If your buns run long or short, send one bun or its supplier code and we cut the die to it.',
     },
     {
-      q: 'What size tray do I need for a footlong?',
-      a: 'A footlong bun needs roughly an 11 inch tray so the ends do not overhang. We also step up the board caliper on that length, because a long floor flexes in the middle when a customer picks the tray up by one end.',
+      q: 'Do footlong hot dog trays need a different board?',
+      a: 'Yes. An 11 inch floor bends in the middle when a customer lifts the tray by one end, so we step up the board caliper on footlong lengths. The quote names the exact board, and the proof shows the final dimensions.',
     },
     {
-      q: 'Will the tray hold chili and cheese without leaking?',
-      a: 'That is what the wall height and the grease-resistant board are for. Tell us the wettest thing on your menu when you ask for a quote and we spec the tray around it. Coated stock holds up longest against warm cheese sauce and chili.',
+      q: 'How tall should the walls be on a chili dog tray?',
+      a: 'Around 2 inches, on a laminated grease-resistant board. That height keeps chili, cheese sauce and onions in the tray on the walk to a seat. A plain mustard dog only needs a low lip, which uses less board.',
     },
     {
-      q: 'Can hot dog trays be stacked in a warmer?',
-      a: 'Yes. We check nesting depth on the dieline so empty trays sit inside each other without wedging, and stack squarely in a holder next to the grill. That matters more than it sounds — trays that jam get pulled two at a time during a rush.',
+      q: 'Can one hot dog tray hold a dog and a side of fries?',
+      a: 'Yes. A wide combo tray holds the dog down one side and fries, tots or chips down the other. We can add a raised divider between them so a wet topping does not reach the fries.',
     },
     {
-      q: 'Can I get a tray that holds a hot dog and fries?',
-      a: 'Yes. A wider combo tray takes the dog down one side and fries, tots or chips down the other. We can also die-cut a raised divider between the two so the fries stay dry if the dog is dressed.',
+      q: 'How are custom hot dog trays packed when they arrive?',
+      a: 'Nested in sleeves of 50 or 100 and packed in flat cartons, shipped with tracking. Nesting depth is checked on the dieline so trays separate cleanly from the stack beside the grill.',
     },
     {
-      q: 'How long do custom printed hot dog trays take?',
-      a: 'Production is 6–7 business days from your approval of the digital proof, with a 3–4 business day rush available. Proofing usually takes a day, so allow around two weeks for a first order and less for a repeat run of the same die.',
+      q: 'Can you print the inside floor of a hot dog tray?',
+      a: 'Yes, and most customers do. The inside floor shows in every photo of the food and the outside walls face the people nearby. Both are set up on one dieline and shown on the free digital proof before printing.',
     },
     {
-      q: 'Are the trays recyclable?',
-      a: 'Uncoated kraft, white and recycled board all go into the paper stream once scraped clean. Lamination adds grease and moisture resistance but makes recycling harder, so if disposal is the priority we will get you the durability another way.',
+      q: 'How many hot dog trays is the smallest order?',
+      a: '500 pieces per design. Volume pricing starts at 1,000, and stadium or franchise quantities can be quoted in tiers. Several designs can share one order, each with its own 500 piece minimum.',
     },
     {
-      q: 'Do you print the inside of the tray as well as the outside?',
-      a: 'Yes, and it is worth doing. The inside floor is what shows in a customer photo of the food, and the outside walls are what the person in the next seat sees. We set both up on the same dieline at no extra design cost.',
+      q: 'How soon can I get printed hot dog trays for an event?',
+      a: 'Production is 6–7 business days from proof approval, or 3–4 business days on a rush. Proofing usually takes a day. Add shipping time to your address, which comes with the quote.',
     },
   ],
 

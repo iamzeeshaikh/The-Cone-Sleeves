@@ -210,6 +210,18 @@
    {
     "q": "Can I see my ice cream cone sleeve artwork on two boards?",
     "a": "Yes. Ask for the same artwork proofed on kraft and on white SBS. Seeing the two side by side usually settles the choice in a minute, and there is no charge for the comparison."
+   },
+   {
+    "q": "Should I choose a paper or a cardboard ice cream cone sleeve?",
+    "a": "Paper suits cones eaten within a few minutes of leaving the counter, since it is thin, cheaper per piece and prints edge to edge. If cones travel further, a cardboard sleeve in 250–350 gsm board absorbs more melt before it softens."
+   },
+   {
+    "q": "Is a heavier cone sleeve board always the better choice?",
+    "a": "No. A very heavy sleeve on a small kids cone is stiff enough to crack the wafer as staff push it in. We match board weight to the cone and to how long customers hold it, and the quote names one specific weight."
+   },
+   {
+    "q": "What artwork works best on recycled board cone sleeves?",
+    "a": "One or two flat inks, generous open space and type set slightly heavier than usual. Recycled fiber is a little gray and flecked, so photographic artwork is the thing to avoid, because process dots break up on the fleck."
    }
   ]
  },
@@ -283,57 +295,6 @@
    {
     "q": "What if I have not settled the fill height for rolled cones?",
     "a": "Order the dieline against the largest fill height you might use. Trimming a rolled wrap down later is a small change, while adding height means producing a new cutting die, which takes time and adds setup."
-   }
-  ]
- },
- "/custom-paper-cone-sleeves/": {
-  "h2": "More questions about paper cone sleeves",
-  "faqs": [
-   {
-    "q": "Should I choose paper or board for my cone sleeves?",
-    "a": "Paper suits cones eaten within a few minutes of leaving the counter, since it is thin, cheaper and prints edge to edge. If cones travel further, <a href=\"/custom-cardboard-cone-sleeves/\">rigid cardboard cone sleeves</a> absorb more melt before softening."
-   },
-   {
-    "q": "Where should I measure a cone for a paper sleeve?",
-    "a": "Measure the outside diameter of the cone where the sleeve will sit, usually about 25 mm below the rim, and send that figure with your quote request. If you would rather not measure, post us two cones and we do it."
-   },
-   {
-    "q": "Can paper and board cone sleeves share one dieline?",
-    "a": "Yes. Plenty of shops run paper for everyday flavors and a heavier board for a signature cone, and both share the same dieline once we have measured your cone, so the fit stays identical across the two."
-   }
-  ]
- },
- "/custom-cardboard-cone-sleeves/": {
-  "h2": "More questions about cardboard cone sleeves",
-  "faqs": [
-   {
-    "q": "Is a heavier cardboard cone sleeve always the better choice?",
-    "a": "No. A very heavy sleeve on a small kids cone is stiff enough to crack the wafer as staff push it in. We match board weight to the cone and to how long customers hold it, and the quote names one specific weight."
-   },
-   {
-    "q": "Why is two-color printing popular on cardboard cone sleeves?",
-    "a": "Two mixed inks carry a brand mark and a background tint at a cost a small shop can manage. Flat areas stay flat and edges stay hard, even on kraft, though photographs still need full four-color printing."
-   },
-   {
-    "q": "Can I run kraft and white cardboard sleeves on one order?",
-    "a": "Yes. Running both boards on the same dieline is straightforward, such as kraft for an artisan line and white SBS for a mainstream one, and pricing works out close to a single-board order of the same total quantity."
-   }
-  ]
- },
- "/custom-eco-friendly-cone-sleeves/": {
-  "h2": "More questions about recycled cone sleeves",
-  "faqs": [
-   {
-    "q": "What artwork works best on recycled board cone sleeves?",
-    "a": "One or two flat inks, generous open space and type set slightly heavier than usual. Recycled fiber is a little gray and flecked, so photographic artwork is the thing to avoid, because process dots break up on the fleck."
-   },
-   {
-    "q": "Can these cone sleeves meet my local authority's packaging rules?",
-    "a": "Send the specific requirement with your quote request. We will either meet it and say so plainly, or tell you that we cannot, rather than printing a claim on the sleeve that your local rules do not support."
-   },
-   {
-    "q": "Can I order matching cone trays with recycled board sleeves?",
-    "a": "Yes. Our <a href=\"/ice-cream-cone-tray/\">kraft trays that carry several cones</a> run on the same unbleached board and can be quoted in the same order, and one artwork file supplies the mark for both."
    }
   ]
  },
@@ -411,6 +372,10 @@
    {
     "q": "Which finish keeps mustard stains off hot dog sleeve artwork?",
     "a": "Gloss or matte lamination puts a film over the printed face, which stops mustard and melted cheese staining the artwork and keeps the sleeve rigid. Uncoated board is the least forgiving option against condiments."
+   },
+   {
+    "q": "Can fries holders be printed to match my hot dog sleeves?",
+    "a": "Yes. Send the sleeve artwork and we lay the fries holder out on the same colors and board, so both can be quoted in one order. Our <a href=\"/custom-fries-sleeves/\">printed fries scoops and cartons</a> are sized to the portion weight you serve."
    }
   ]
  },
@@ -605,8 +570,8 @@
     "a": "Use a tray when the dog is dressed with chili, cheese sauce, slaw or onions, since it needs walls and a floor. For a simple dog eaten walking, <a href=\"/custom-hot-dog-sleeves/\">printed hot dog sleeves</a> are faster to load and use less board."
    },
    {
-    "q": "Why does a footlong hot dog tray need heavier board?",
-    "a": "The longer floor wants to flex in the middle when the tray is picked up by one end. A slightly heavier board keeps it from sagging under a loaded footlong, so toppings stay put on the walk to a seat."
+    "q": "Can I order standard and footlong hot dog trays in one run?",
+    "a": "Yes. Each length has its own dieline and counts as its own design, so each needs 500 pieces. Both are quoted together, can share one artwork file and ship in the same delivery."
    }
   ]
  },

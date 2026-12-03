@@ -40,7 +40,7 @@ export const product: Product = {
   gallery: [
     {
       src: '/media/lib/ice-cream-cone-tray/cardboard-ice-cream-cone-tray.jpg',
-      alt: 'Kraft cone tray with four die-cut holes for takeaway cones',
+      alt: 'Kraft cone tray with four die-cut holes for takeout cones',
     },
     {
       src: '/media/lib/ice-cream-cone-tray/custom-ice-cream-cone-tray.jpg',
@@ -127,13 +127,17 @@ export const product: Product = {
     },
     {
       h2: 'Two, four or six holes: choosing a layout',
-      html: `<p>Hole count is a service decision more than a packaging one. Look at what a typical order at your counter looks like.</p>
-      <ul>
-        <li><strong>Two holes</strong> — a small, cheap carrier for a couple. Uses the least board, fits in one hand easily, and stores in almost no space. The layout most trucks and window kiosks start with.</li>
-        <li><strong>Four holes</strong> — the family size and the most common order. Two by two is the steadiest arrangement; a single row of four is easier to carry through a crowd but wants a stiffer board.</li>
-        <li><strong>Six holes</strong> — for group orders, parties and catering, and for pre-scooping during a rush. Needs the heaviest board and the widest hole spacing so scoops do not knock together.</li>
-      </ul>
-      <p>You can also add a raised center panel between the holes so the tray has a handle, which changes how it is carried and gives you a second printed surface at eye level. Send us a sample cone, or a photo of a filled cone with a ruler alongside it, and we will build the dieline free and show you the layout on a proof before anything prints. Our guide to <a href="/blog/how-to-choose-cone-sleeve-size/">measuring cones before you order</a> covers how to take the measurement properly.</p>`,
+      html: `<p>Hole count is a service decision more than a packaging one. Look at what a typical order at your counter looks like, then match the tray to it.</p>
+      <table>
+        <thead><tr><th>Layout</th><th>Best for</th><th>Board</th><th>Watch out for</th></tr></thead>
+        <tbody>
+          <tr><td>2 holes</td><td>Couples, trucks, window kiosks</td><td>Standard tray caliper</td><td>Least board, smallest storage footprint</td></tr>
+          <tr><td>4 holes, 2 by 2</td><td>Family orders, the most common size</td><td>Heavier caliper</td><td>Steadiest arrangement to carry</td></tr>
+          <tr><td>4 holes in a row</td><td>Carrying through a crowd</td><td>Stiffer again</td><td>A long sheet flexes if the board is light</td></tr>
+          <tr><td>6 holes</td><td>Parties, catering, pre-scooping</td><td>Heaviest caliper</td><td>Holes spaced wide so scoops do not touch</td></tr>
+        </tbody>
+      </table>
+      <p>A raised center panel between the holes turns the tray into something with a handle and gives you a second printed surface at eye level. Other counts, such as three in a row for a trio deal, can be cut on request. Our guide to <a href="/blog/how-to-choose-cone-sleeve-size/">measuring cones before you order</a> covers how to take the measurement properly.</p>`,
     },
     {
       h2: 'Cone sleeve or cone tray? When a shop needs each',
@@ -147,8 +151,19 @@ export const product: Product = {
     {
       h2: 'Board, print and finish for a tray that gets dripped on',
       html: `<p>A loaded cone tray gets wet from above. Melt runs down the cone, reaches the hole, and pools on the board around it, so the surface around each hole is the part that has to hold up.</p>
-      <p>White SBS cardstock is the brightest base and the usual pick for full-color work — flavors, characters, seasonal art and photographs all reproduce cleanly on it. Natural kraft is the warm brown, artisan-looking option; ink shifts warmer on it, so it suits a one- or two-color logo better than photographic art. Recycled board carries a flecked texture and is the choice where sustainability is part of the pitch, and our note on <a href="/blog/cone-sleeve-materials-explained/">board weights and coatings explained</a> covers the differences in detail.</p>
-      <p>For finish, gloss or matte lamination adds real moisture resistance where melt collects, and matte photographs better under a shop's overhead lighting. Uncoated is the most recyclable and takes a marker if staff write flavors on the tray, but it darkens where a drip sits. Spot UV and foil are worth it on the handle panel, which is the surface at eye level while the tray is being carried.</p>`,
+      <p>White SBS cardstock is the brightest base and the usual pick for full-color work — flavors, characters, seasonal art and photographs all reproduce cleanly on it. Natural kraft is the warm brown, artisan-looking option; ink shifts warmer on it, so it suits a one- or two-color logo better than photographic art. Recycled board carries a flecked texture and prints close to white, and our note on <a href="/blog/cone-sleeve-materials-explained/">board weights and coatings explained</a> covers the differences in detail.</p>
+      <p>For finish, gloss or matte lamination adds real moisture resistance where melt collects, and matte photographs better under a shop's overhead lighting. Uncoated board takes a marker if staff write flavors on the tray, but it darkens where a drip sits. Spot UV and foil are worth it on the handle panel, which is the surface at eye level while the tray is being carried.</p>`,
+    },
+    {
+      h2: 'Ordering ice cream cone trays in five steps',
+      html: `<ol>
+        <li>Send one of your cones, or a photo of a filled cone beside a ruler, and name the cone type (waffle, sugar, cake or kids).</li>
+        <li>Choose a layout and a quantity. The minimum is 500 trays per design, with volume pricing from 1,000.</li>
+        <li>We cut the hole diameter to your cone, build the dieline free and send a price.</li>
+        <li>You approve a free digital proof showing the hole spacing, the fold lines and the artwork on every printed panel.</li>
+        <li>Production takes 6–7 business days after approval (3–4 on a rush), and trays ship flat and scored with tracking.</li>
+      </ol>
+      <p>Flat trays fold into shape at the counter in a second, so a kiosk with one storage shelf can hold a season of stock. Reorders reuse the same die, which skips the measuring step entirely.</p>`,
     },
   ],
 

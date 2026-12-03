@@ -163,7 +163,7 @@ export const product: Product = {
     },
   ],
 
-  related: ['ice-cream-cone-sleeves', 'custom-ice-cream-cone-wrappers', 'waffle-cone-sleeves', 'custom-paper-cone-sleeves'],
+  related: ['ice-cream-cone-sleeves', 'custom-ice-cream-cone-wrappers', 'waffle-cone-sleeves', 'ice-cream-cone-tray'],
 
   keywords: [
     'rolled ice cream cone sleeves',

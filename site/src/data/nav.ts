@@ -23,9 +23,6 @@ export const PRODUCTS: NavProduct[] = [
   { slug: 'custom-cake-cone-sleeves', path: '/custom-cake-cone-sleeves/', label: 'Cake Cone Sleeves', group: 'cone' },
   { slug: 'custom-crepe-sleeves', path: '/custom-crepe-sleeves/', label: 'Crepe Sleeves', group: 'cone' },
   { slug: 'custom-rolled-ice-cream-cone-sleeves', path: '/custom-rolled-ice-cream-cone-sleeves/', label: 'Rolled Ice Cream Cone Sleeves', group: 'cone' },
-  { slug: 'custom-paper-cone-sleeves', path: '/custom-paper-cone-sleeves/', label: 'Paper Cone Sleeves', group: 'cone' },
-  { slug: 'custom-cardboard-cone-sleeves', path: '/custom-cardboard-cone-sleeves/', label: 'Cardboard Cone Sleeves', group: 'cone' },
-  { slug: 'custom-eco-friendly-cone-sleeves', path: '/custom-eco-friendly-cone-sleeves/', label: 'Eco-Friendly Cone Sleeves', group: 'cone' },
   { slug: 'custom-ice-cream-cone-wrappers', path: '/custom-ice-cream-cone-wrappers/', label: 'Ice Cream Cone Wrappers', group: 'cone' },
 
   { slug: 'custom-food-sleeves', path: '/custom-food-sleeves/', label: 'Food Sleeves', group: 'food' },
