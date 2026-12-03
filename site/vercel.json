@@ -2,6 +2,36 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/custom-paper-cone-sleeves",
+      "destination": "https://www.theconesleeves.com/ice-cream-cone-sleeves/",
+      "statusCode": 301
+    },
+    {
+      "source": "/custom-paper-cone-sleeves/",
+      "destination": "https://www.theconesleeves.com/ice-cream-cone-sleeves/",
+      "statusCode": 301
+    },
+    {
+      "source": "/custom-cardboard-cone-sleeves",
+      "destination": "https://www.theconesleeves.com/ice-cream-cone-sleeves/",
+      "statusCode": 301
+    },
+    {
+      "source": "/custom-cardboard-cone-sleeves/",
+      "destination": "https://www.theconesleeves.com/ice-cream-cone-sleeves/",
+      "statusCode": 301
+    },
+    {
+      "source": "/custom-eco-friendly-cone-sleeves",
+      "destination": "https://www.theconesleeves.com/ice-cream-cone-sleeves/",
+      "statusCode": 301
+    },
+    {
+      "source": "/custom-eco-friendly-cone-sleeves/",
+      "destination": "https://www.theconesleeves.com/ice-cream-cone-sleeves/",
+      "statusCode": 301
+    },
+    {
       "source": "/(.*)",
       "has": [
         {
@@ -713,36 +743,6 @@
     {
       "source": "/blog/feed/",
       "destination": "/feed/",
-      "statusCode": 301
-    },
-    {
-      "source": "/custom-paper-cone-sleeves",
-      "destination": "/ice-cream-cone-sleeves/",
-      "statusCode": 301
-    },
-    {
-      "source": "/custom-paper-cone-sleeves/",
-      "destination": "/ice-cream-cone-sleeves/",
-      "statusCode": 301
-    },
-    {
-      "source": "/custom-cardboard-cone-sleeves",
-      "destination": "/ice-cream-cone-sleeves/",
-      "statusCode": 301
-    },
-    {
-      "source": "/custom-cardboard-cone-sleeves/",
-      "destination": "/ice-cream-cone-sleeves/",
-      "statusCode": 301
-    },
-    {
-      "source": "/custom-eco-friendly-cone-sleeves",
-      "destination": "/ice-cream-cone-sleeves/",
-      "statusCode": 301
-    },
-    {
-      "source": "/custom-eco-friendly-cone-sleeves/",
-      "destination": "/ice-cream-cone-sleeves/",
       "statusCode": 301
     }
   ],
