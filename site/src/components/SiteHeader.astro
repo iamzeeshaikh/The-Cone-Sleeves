@@ -23,6 +23,7 @@ const waHref = `https://wa.me/${SITE.whatsapp.telephone}?text=${encodeURICompone
   <div class="container topbar-inner">
     <div class="topbar-contact">
       <a href={`tel:${SITE.phone}`}><Icon name="phone" size={14} />{SITE.phone}</a>
+      <a href={`tel:${SITE.phone2Tel}`}><Icon name="phone" size={14} />{SITE.phone2}</a>
       <a href={`mailto:${SITE.email}`}><Icon name="mail" size={14} />{SITE.email}</a>
     </div>
     <div class="topbar-links">
@@ -150,6 +151,9 @@ const waHref = `https://wa.me/${SITE.whatsapp.telephone}?text=${encodeURICompone
     <a class="btn btn-primary btn-block" href="/get-a-free-quote/">Get a Free Quote</a>
     <a class="btn btn-ghost btn-block" href={`tel:${SITE.phone}`}>
       <Icon name="phone" size={16} />Call {SITE.phone}
+    </a>
+    <a class="btn btn-ghost btn-block" href={`tel:${SITE.phone2Tel}`}>
+      <Icon name="phone" size={16} />Call {SITE.phone2}
     </a>
     <a class="btn btn-ghost btn-block" href={waHref} rel="noopener" target="_blank">
       <Icon name="whatsapp" size={16} />WhatsApp us

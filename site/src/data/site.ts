@@ -2,6 +2,9 @@ export const SITE = {
   origin: 'https://www.theconesleeves.com',
   name: 'The Cone Sleeves',
   phone: '+1-503-358-0443',
+  /** Second line (rings in the CRM). Visible contact spots only: never schema, policies or checkout. */
+  phone2: '+1-839-269-1435',
+  phone2Tel: '+18392691435',
   email: 'info@theconesleeves.com',
   address: 'Da 408, San Jose, CA 95128, United States',
   streetAddress: 'Da 408',
