@@ -1,10 +1,11 @@
 export const SITE = {
   origin: 'https://www.theconesleeves.com',
   name: 'The Cone Sleeves',
-  phone: '+1-503-358-0443',
-  /** Second line (rings in the CRM). Visible contact spots only: never schema or checkout. Policy pages: only beside the old number in their contact line (owner, 2026-12-10). */
-  phone2: '+1-839-269-1435',
-  phone2Tel: '+18392691435',
+  /** The one phone number shown everywhere: text, tel: links, schema, order emails (owner, 2026-12-17). WhatsApp keeps its own number below. */
+  phone: '+1-839-269-1435',
+  phoneTel: '+18392691435',
+  /** Frozen wording of the contact line in the privacy and terms pages (policy text is not edited). */
+  policyPhones: '+1-503-358-0443 or +1-839-269-1435',
   email: 'info@theconesleeves.com',
   address: 'Da 408, San Jose, CA 95128, United States',
   streetAddress: 'Da 408',

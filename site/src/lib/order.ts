@@ -20,7 +20,7 @@ export const SITE_URL = SITE.origin;
 export const SITE_NAME = SITE.name;
 export const SITE_EMAIL = SITE.email;
 export const SITE_PHONE = SITE.phone;
-export const SITE_PHONE_TEL = SITE.phone;
+export const SITE_PHONE_TEL = SITE.phoneTel;
 
 export const CURRENCY = PRICE_CURRENCY;
 export const UNIT_PRICE = PRICE; // 0.50
